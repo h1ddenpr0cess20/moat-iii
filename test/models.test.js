@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { FOOTPRINTS } from 'madness-engine/buildings';
+import { FOOTPRINTS } from 'madness-classics/buildings';
 import { BUILDINGS } from '../src/catalog.js';
 import { modelFor, sizeOf } from '../src/render/models/index.js';
 

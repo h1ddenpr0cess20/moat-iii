@@ -15,6 +15,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
+    "madness-classics": "github:h1ddenpr0cess20/madness-classics",
     "madness-engine": "github:h1ddenpr0cess20/madness-engine"
   },
   "devDependencies": {

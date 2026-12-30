@@ -1,7 +1,7 @@
 import { bake, createStatic } from 'madness-engine/models/model';
 import { createBakeLibrary } from 'madness-engine/models/bake';
 import { Batch, Mesher } from 'madness-engine/mesher';
-import { boxtruck, hatchback, mountWheels, pickup, sedan, truckwheel, wheel } from 'madness-engine/scenery/vehicles';
+import { boxtruck, hatchback, mountWheels, pickup, sedan, truckwheel, wheel } from 'madness-classics/scenery/vehicles';
 import { DIRS } from '../config.js';
 import { hash2, mulberry32 } from '../rng.js';
 import { heightAt } from '../world/world.js';

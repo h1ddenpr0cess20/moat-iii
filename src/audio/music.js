@@ -1,5 +1,5 @@
-import { NOTE } from 'madness-engine/audio';
-import { room } from 'madness-engine/music/theory';
+import { NOTE } from 'madness-classics/audio';
+import { room } from 'madness-classics/music/theory';
 import { hash2 } from '../rng.js';
 
 /**
