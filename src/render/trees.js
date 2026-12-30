@@ -3,7 +3,7 @@ import { ZONE_ID } from '../catalog.js';
 import { hash2 } from '../rng.js';
 import { HV, SUB, heightAt, idx } from '../world/world.js';
 import { Mesher, partGeometry } from 'madness-engine/mesher';
-import { cypress, fanPalm, palm, redwood } from 'madness-engine/flora';
+import { cypress, fanPalm, palm, redwood } from 'madness-classics/flora';
 import { freeInstances } from './dispose.js';
 
 /**
